@@ -12,6 +12,9 @@ A list of known major issues:
 
 ![Transcode Stream Profile](https://github.com/kiall/android-tvheadend/raw/gh-pages/images/stream-profiles/transcode-h264-aac.png)
 
+## ADB Details
+
+See [ADB](ADB) for general info.
 
 * USB Connection - Not Supported (At least, I don't believe it is!).
 * Wifi Connection - Supported natively.
