@@ -4,12 +4,15 @@ If you're not sure where to put something, put it anywhere + create an issue and
 
 # Device Support
 
-Details and recommendations for different devices:
+For a device to be supported, it MUST be an "Android TV" device. (Note - This is different to a "Android" device in a TV set top box form factor).
+
+Details and recommendations for different devices, this is not a complete list of supported devices:
 
 * [Nexus Player](Nexus-Player)
 * [nVidia Shield](nVidia-Shield)
 * [Sony Android TV](Sony-Android-TV)
 * .. add more
+
 
 # Device NON Support
 
