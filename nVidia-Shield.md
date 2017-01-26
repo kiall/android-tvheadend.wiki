@@ -8,3 +8,5 @@ A list of known major issues:
 
 * Stream Profile: Matroska (MKV) (default settings)
 * Session Choice: ExoPlayer
+
+![MKV Stream Profile](https://github.com/kiall/android-tvheadend/raw/gh-pages/images/stream-profiles/mkv.png)
