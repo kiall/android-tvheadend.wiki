@@ -9,3 +9,5 @@ A list of known major issues:
 
 * Stream Profile: Transcode to h264
 * Session Choice: VLC
+
+![Transcode Stream Profile](https://github.com/kiall/android-tvheadend/raw/gh-pages/images/stream-profiles/transcode-h264-aac.png)
