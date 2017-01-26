@@ -11,6 +11,14 @@ Details and recommendations for different devices:
 * [Sony Android TV](Sony-Android-TV)
 * .. add more
 
+# Network Support and Personal Setups
+
+The app should support anything TVHeadend can send it's way, but heres some known working setups for different networks:
+
+UK / Ireland:
+
+* [Kialls Setup](Kialls-Setup) - Saorview and Freesat, WebGrab++ for EPG on Sony 2015 Android TV, Nexus Player, nVidia Sheild.
+
 # Debugging Guides
 
 * [How to use ADB to gather logs](ADB)
