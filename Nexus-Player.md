@@ -1,6 +1,7 @@
 ## Status:
 
-* Known Working
+A list of known major issues:
+
 * No known issues
 
 ## Recommended Settings:
