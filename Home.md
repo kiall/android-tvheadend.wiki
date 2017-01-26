@@ -11,6 +11,14 @@ Details and recommendations for different devices:
 * [Sony Android TV](Sony-Android-TV)
 * .. add more
 
+# Device NON Support
+
+For a device to be supported, it MUST be an "Android TV" device. (Note - This is different to a "Android" device in a TV set top box form factor).
+
+This is a non-complete list of unsupported devices:
+
+* Amazon Fire TV devices
+
 # Network Support and Personal Setups
 
 The app should support anything TVHeadend can send it's way, but heres some known working setups for different networks:
