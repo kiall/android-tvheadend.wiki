@@ -14,6 +14,7 @@ Each Muxdump can be plumbed into TVHeadend, almost as if it was a tuner card, al
  * `curl -m30 --user "Username:Password" "http://XXXXXXXX:9981/play/stream/mux/5478eff9f241326841ec0aeef1f49ef9?title=10818V%20%2F%20DVB-S%20Network" > sample.ts`
  * Be sure to inclide the trailing `> sample.ts` - which will cause Curl to save the data to a file, rather than spew it onto your SSH session.
  * Be sure to surround the URL and User:Pass with double quotes ("), Bash will treat some of the characters in the URL as special and won't do what you expect.
+ * If a channel issue takes some time to appear, e.g. say it takes 10-15 minutes of watching a channel to appear, then you'll need to change the `-m30` to however many seconds it will take to reproduce the issue. This will result in larger filesizes, but may be necessary.
 3. Check the file is sane
   * `file sample.ts` should tell you the file is "data". If it says anything else, the URL, username/password, or similar is wrong.
   * `du -h sample.ts` should tell you the size of the file, 30 seconds on DVB-S SD mux results in about 100MB of data, if this file is tiny (less than 20MB), it's certainly not recorded correctly.
