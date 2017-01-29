@@ -38,4 +38,4 @@ UK / Ireland:
 
 Anything remotely related to the app can go here, from EPG source setup, to TVHeadend server hardware recommendations. Whatever you think is relevant..
 
-* Nothing here (yet)
+* [Recording a Muxdump to share with developers](Muxdump)
