@@ -26,3 +26,5 @@ Each Muxdump can be plumbed into TVHeadend, almost as if it was a tuner card, al
   * This depends on how and where your running all these commands.
   * One option is SCP - Google for "Mac SCP" / "Windows SCP" etc for tools to connect to your TVheadend server over SSH to copy the file.
   * Upload this file to a filesharing service. e.g. Dropbox, OneDrive etc and provide the developers with the address to download
+
+When sharing the file, plus include the name of the channel showing the issue, what device you tested with, what version of Android it's running, what version of TVHeadend you're running, a description of the issue, and any other details that may be relevant!
