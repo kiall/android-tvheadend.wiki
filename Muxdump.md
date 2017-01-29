@@ -2,6 +2,8 @@ Creating and sharing a Muxdump will allow the developers to test for issues usin
 
 This can be useful for testing e.g. odd codecs, or other oddities in the streams.
 
+Each Muxdump can be plumbed into TVHeadend, almost as if it was a tuner card, allowing the developers to experiment with various TVHeadend settings etc.
+
 ## How to create a Muxdump
 
 1. Start by tracking down the Mux that matches that channel you are having issues with.
