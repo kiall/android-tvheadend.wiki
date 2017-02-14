@@ -11,6 +11,7 @@ Details and recommendations for different devices, this is not a complete list o
 * [Nexus Player](Nexus-Player)
 * [nVidia Shield](nVidia-Shield)
 * [Sony Android TV](Sony-Android-TV)
+* WeTek Hub - only with [Android TV firmware](http://www.wetekforums.com/v/index.php?p=/discussion/28879/rom-weos-1-0-2-based-android-tv-v1-0/p1)
 * .. add more
 
 
