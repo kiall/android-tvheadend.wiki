@@ -30,7 +30,10 @@ The app should support anything TVHeadend can send it's way, but heres some know
 
 UK / Ireland:
 
-* [Kialls Setup](Kialls-Setup) - Saorview and Freesat, WebGrab++ for EPG on Sony 2015 Android TV, Nexus Player, nVidia Sheild.
+* [Kialls Setup](Kialls-Setup) - Saorview and Freesat, WebGrab++ for EPG on Sony 2015 Android TV, Nexus Player, NVIDIA SHIELD.
+
+Germany/Austria:
+* [Tunip Setup](Tunips-Setup) - DVB-S, WebGrab++ for EPG NVIDIA SHIELD.
 
 # Debugging Guides
 
