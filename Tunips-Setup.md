@@ -1,5 +1,7 @@
 TODO - Document the setup
 
+Each part is running in a own docker container.
+
 ## Misc Details:
 
 * TVHeadend Version: 4.1-2447
@@ -8,15 +10,45 @@ TODO - Document the setup
 * WebGrab++ for EPG data, including episode images etc
 
 ## TVHeadned Setup
-
+**DVB Inputs / TV adapters**  
 TODO
+
+**DVB Inputs / Networks**  
+TODO
+
+**DVB Inputs / Muxes**  
+TODO
+
+**DVB Inputs / Services**  
+TODO
+
+**General / Base / Picon**  
+Channel icon name scheme: No scheme  
+Picon path: file:///data/picons  
+Picon name scheme: Standard  
 
 ## Picons Setup
+**build-input/backgrounds.conf**
+```
+# Tvheadend
+264x198;264x198;light;transparent
+```
 
-TODO
+**build-input/tvheadend.serverconf**
+```
+TVH_HOST="<ip-of-tvheadend-server>"
+TVH_PORT="9981"
+TVH_USER="<username>"
+TVH_PASS="<password>"
+```
+Updating the channel logos:
+```
+1-build-servicelist.sh srp
+2-build-picons.sh srp
+```
 
 ## WebGrab++ Setup
-WebGrab++.config.xml
+**WebGrab++.config.xml**
 ```
 <?xml version="1.0"?>
 <settings>
@@ -84,7 +116,7 @@ WebGrab++.config.xml
 </settings>
 ```
 
-tvspielfilm.de.ini
+**ini/tvspielfilm.de.ini**
 ```
 **------------------------------------------------------------------------------------------------
 * @header_start
