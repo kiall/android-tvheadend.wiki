@@ -85,3 +85,77 @@ WebGrab++.config.xml
 ```
 
 tvspielfilm.de.ini
+```
+**------------------------------------------------------------------------------------------------
+* @header_start
+* WebGrab+Plus ini for grabbing EPG data from TvGuide websites
+* @Site: live.tvspielfilm.de
+* @MinSWversion: V1.57
+* @Revision 2 - [18/11/2016] tunip
+*   - added season/episode information
+* @Revision 1 - [11/11/2016] tunip
+*   - change index start time
+*   - improved scraping of title
+*   - channel file creation added
+*   - set timezone to UTC
+* @Revision 0 - [11/10/2016] tunip
+*   - creation
+* @Remarks:
+* @header_end
+**------------------------------------------------------------------------------------------------
+site {url=tvspielfilm.de|timezone=UTC|maxdays=7|cultureinfo=de-DE|charset=UTF-8|titlematchfactor=90}
+site {episodesystem=xmltv_ns}
+*
+url_index {url|http://live.tvspielfilm.de/static/broadcast/list/|channel|/|urldate|}
+url_index.headers {customheader=Accept-Encoding=gzip,deflate}
+*
+urldate.format {datestring|yyyy-MM-dd}
+*
+index_showsplit.scrub {multi|"hexId"|||}
+index_showsplit.modify {cleanup}
+*
+index_start.scrub {regex||"timestart":(\d{10})||}
+index_stop.scrub {single|"timeend"|:|,|"}
+index_title.scrub {single|"title":"||"|"}
+index_title.modify {addstart("")|Nicht Gesetzt}
+index_subtitle.scrub {single|"episodeTitle":"||"|"}
+index_subtitle.scrub {single|"subline":"||"|"}
+index_description.scrub {single|"text":"|||","}
+index_description.modify {replace|","|.}
+index_description.modify {addstart("")|Keine Programminformation verfügbar}
+index_director.scrub {single|"director":"||"|"}
+index_actor.scrub {multi|"actors":|":"|"}|]}
+index_category.scrub {single|"genre":"||"|"}
+index_country.scrub {single|"country":"||"|"}
+index_country.modify {remove|\}
+index_productiondate.scrub {single|"year":|||}}
+index_showicon.scrub {single|"images"|"size4":"|"|}}
+index_showicon.modify {remove|\}
+index_rating.scrub {single|"fsk"|:|,|"}
+*
+index_temp_3.scrub {single|"seasonNumber":"||"|"}
+index_temp_3.modify {clear(> "10000")}
+index_temp_3.modify {addstart(not "")|S}
+index_temp_4.scrub {single|"episodeNumber":"||"|"}
+index_temp_4.modify {clear(> "1000")}
+index_temp_4.modify {remove(not "")|\}
+index_temp_4.modify {substring(not "" type=regex)|"^(\d+)(?:/\d+)?$"} *removes the episdoe total../xx
+index_temp_4.modify {addstart(not "")|E}
+index_episode.modify {addstart(pattern="S'S1'E'E1'/'Et1'""S'S1'E'E1'""S'S1'""E'E1'")|'index_temp_3''index_temp_4'}
+*
+** for future use.
+*index_temp_5.scrub {single|"isLive":|||}
+*index_temp_6.scrub {single|"isNew":|||}
+*index_temp_7.scrub {single|"isTipOfTheDay":|||}
+*index_temp_8.scrub {single|"isTopTop":|||}
+*index_temp_9.scrub {single|"conclusion":"|||","}
+*
+**  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _  _
+**      #####  CHANNEL FILE CREATION (only to create the xxx-channel.xml file)
+**
+** @auto_xml_channel_start
+*url_index {url|https://live.tvspielfilm.de/static/content/channel-list/livetv}
+*index_site_id.scrub {multi|"id":"||"|"}
+*index_site_channel.scrub {multi|"name":"||"|"}
+** @auto_xml_channel_end
+```
