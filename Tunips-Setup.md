@@ -201,3 +201,8 @@ index_episode.modify {addstart(pattern="S'S1'E'E1'/'Et1'""S'S1'E'E1'""S'S1'""E'E
 *index_site_channel.scrub {multi|"name":"||"|"}
 ** @auto_xml_channel_end
 ```
+
+Updating the EPG:
+```
+mono WebGrab+Plus.exe /config
+```
