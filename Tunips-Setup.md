@@ -28,18 +28,28 @@ Picon path: file:///data/picons
 Picon name scheme: Standard  
 
 ## Picons Setup
+Set size, style and background for the logos.
+
 **build-input/backgrounds.conf**
 ```
 # Tvheadend
 264x198;264x198;light;transparent
 ```
+Syntax:  
+`<resolution>;<resolution-padding>;<logotype>;<background>`
+
+Connect to the Tvheadend server and fetch the channel list (only create picons for usesd channels)
 
 **build-input/tvheadend.serverconf**
 ```
-TVH_HOST="<ip-of-tvheadend-server>"
+# hostname or ip address of tvheadend server (default: "localhost")
+TVH_HOST="localhost"
+# port of tvheadend API (default: 9981)
 TVH_PORT="9981"
-TVH_USER="<username>"
-TVH_PASS="<password>"
+# tvheadend user name
+TVH_USER=""
+# tvheadend password of above user
+TVH_PASS=""
 ```
 Updating the channel logos:
 ```
