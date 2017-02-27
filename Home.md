@@ -33,7 +33,7 @@ UK / Ireland:
 * [Kialls Setup](Kialls-Setup) - Saorview and Freesat, WebGrab++ for EPG on Sony 2015 Android TV, Nexus Player, NVIDIA SHIELD.
 
 Germany/Austria:
-* [Tunip Setup](Tunips-Setup) - DVB-S, WebGrab++ for EPG NVIDIA SHIELD.
+* [Tunips Setup](Tunips-Setup) - DVB-S, WebGrab++ for EPG NVIDIA SHIELD.
 
 # Debugging Guides
 
