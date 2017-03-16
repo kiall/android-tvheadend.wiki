@@ -42,7 +42,7 @@ Unzip to your home directory.
 e.g:
 `/home/“user“/adb/`
 
-Open a Terminl, go to the adb dir and set adb executable. Ubuntu chmod +x adb
+Open a terminal, go to the adb dir and set adb executable. Ubuntu chmod +x adb
 
 ### macOS
 https://dl.google.com/android/repository/platform-tools-latest-darwin.zip
