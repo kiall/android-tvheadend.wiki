@@ -27,7 +27,7 @@ Get the adb-tools for your platform.
 ### Windows:
 https://dl.google.com/android/repository/platform-tools-latest-windows.zip
 
-The easiest way is to unzip the tools in the root directory, which simplifies the navigation in the console.
+The easiest way is to unzip the tools into the root directory, which simplifies the navigation in the console.
 
 e.g. `c:\adb\`
 
