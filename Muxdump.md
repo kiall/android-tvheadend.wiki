@@ -6,13 +6,14 @@ Each Muxdump can be plumbed into TVHeadend, almost as if it was a tuner card, al
 
 ## How to create a Muxdump
 
-1. Start by tracking down the Mux that matches that channel you are having issues with.
- 1. Trace the Channel from the Channels tab to the Services tab, using the "Services" field.
- 2. Trace the Service from the Services tab, to the Muxes tab, using the "Network" and "Mux" columns.
- 3. Right Click the Play Icon, and choose Copy URL.
+1. Start by tracking down the Service that matches that channel you are having issues with. 
+   1. **We need to record the from the Service URL, and NOT record from the Channel URL.**
+   2. Trace the Channel from the Channels tab to the Services tab, using the "Services" field.
+   3. Right Click the Play Icon **on the service tab**, and choose Copy URL / Copy Address to Clipboard / etc.
+   4. If the URL does not contain "play/stream/service", it's not the correct URL.
 2. Now, record 30 seconds of raw Mux data. Doing this on your TVHeadend server though SSH is likely the simplest.
- * `curl -m30 --user "Username:Password" "http://XXXXXXXX:9981/play/stream/mux/5478eff9f241326841ec0aeef1f49ef9?title=10818V%20%2F%20DVB-S%20Network" > sample.ts`
- * Be sure to inclide the trailing `> sample.ts` - which will cause Curl to save the data to a file, rather than spew it onto your SSH session.
+ * `curl -m30 --user "Username:Password" "http://XXXXXXXX:9981/play/stream/service/5478eff9f241326841ec0aeef1f49ef9?title=10818V%20%2F%20DVB-S%20Network" > sample.ts`
+ * Be sure to include the trailing `> sample.ts` - which will cause Curl to save the data to a file, rather than spew it onto your SSH session.
  * Be sure to surround the URL and User:Pass with double quotes ("), Bash will treat some of the characters in the URL as special and won't do what you expect.
  * If a channel issue takes some time to appear, e.g. say it takes 10-15 minutes of watching a channel to appear, then you'll need to change the `-m30` to however many seconds it will take to reproduce the issue. This will result in larger filesizes, but may be necessary.
 3. Check the file is sane
