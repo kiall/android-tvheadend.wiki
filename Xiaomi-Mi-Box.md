@@ -8,5 +8,5 @@ A list of known major issues:
 
 See [ADB](ADB) for general info.
 
-* USB Connection - Supported natively.
+* USB Connection - Supported naively.
 * Wifi Connection  - Not Supported without root
